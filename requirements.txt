@@ -1,0 +1,11 @@
+# Python dependencies for NASA Exoplanet Database Project
+# Install with: pip install -r requirements.txt
+
+pandas>=2.0.0           # Data manipulation and CSV reading
+sqlalchemy>=2.0.0       # Database ORM and connection handling
+psycopg2-binary>=2.9.0  # PostgreSQL adapter for Python
+tqdm>=4.65.0            # Progress bars for ETL pipeline
+matplotlib>=3.7.0       # Data visualization
+seaborn>=0.12.0         # Statistical visualization
+jupyter>=1.0.0          # For Jupyter notebooks (optional but recommended)
+
